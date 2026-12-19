@@ -588,7 +588,19 @@ h3 {
     font-size: 0.95rem;
     color: var(--text-primary);
     max-width: 58ch;
+    margin-bottom: 10px;
+}
+
+.project-contribution {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    max-width: 58ch;
     margin-bottom: 14px;
+}
+
+.project-contribution strong {
+    color: var(--accent-text);
+    font-weight: 600;
 }
 
 .stack-list {
@@ -694,6 +706,57 @@ h3 {
 .subhead-spaced {
     margin-top: 22px;
     margin-bottom: 6px;
+}
+
+.achievement-item {
+    margin-top: 10px;
+    padding: 14px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    transition: border-color 0.15s ease;
+}
+
+.achievement-item:hover {
+    border-color: var(--accent-text);
+}
+
+.achievement-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+
+.achievement-top strong {
+    color: var(--text-primary);
+    font-size: 0.96rem;
+}
+
+.achievement-desc {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.cert-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--accent-text);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 4px;
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.cert-link:hover {
+    color: var(--text-primary);
+    transform: translateX(2px);
 }
 
 .resume-list {
